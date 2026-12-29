@@ -43,8 +43,21 @@ if(true)
 //console.log(a);
 //console.log(b);
 }
-fun()
+//fun()
 //console.log(a);
+
+
+for(let m=0;m<5;m++) console.log(m);
+console.log("m : "+m)
+
+for(var m=0;m<5;m++) console.log(m);
+console.log("m : "+m)
+
+for(let n=0;n<5;n++) console.log('*');
+
+for(let n=0;n<5;n++) console.log(n+'*');
+
+
 
 
 
