@@ -1,5 +1,5 @@
 # Day-5
 
 ## DOM
-- # document.getElementById()
-- # document.getElementsByClassName()
+- ### document.getElementById()
+- ### document.getElementsByClassName()
